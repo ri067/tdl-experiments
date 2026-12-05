@@ -1,6 +1,6 @@
 # Pre-Filling Attacks on Diffusion Language Models
 
-Code for the technical report Pre-Filling Attacks on Diffusion Language Models (CSE 643: Theory of Deep Learning, December 2026).
+Code for the technical report Pre-Filling Attacks on Diffusion Language Models (CSE 516: Theory of Deep Learning, December 2026).
 Group Members: Amritanshu and Kuber
 
 ## Contents
